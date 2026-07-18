@@ -1,0 +1,5 @@
+pytest
+allure-pytest
+requests
+selenium
+webdriver-manager
